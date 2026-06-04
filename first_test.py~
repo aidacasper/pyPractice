@@ -1,0 +1,19 @@
+print("Running first python test program...")
+
+confirm = 0
+
+while confirm != 1:
+    i = input('type something: ')
+    print("You wrote:'", i, "', would you like to save this? [y/n]:")
+    option = input()
+    if option == 'y':
+        with open('save1.txt', 'w', encoding='utf-8') as file:
+            file.write(i)
+
+    print("Would you like to type something else? ")
+    option = input('[y/n]:')
+    if option == 'n':
+        confirm += 1
+
+
+print("Terminating first python test program...")
